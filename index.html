@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSTAFO BUILD 3D</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="#">MUSTAFO <span>BUILD</span></a>
+  <span class="top-description">ARCHITECTURE · 3D WORLD</span>
+</header>
+
+<main>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">WELCOME TO MY WORLD</div>
+      <h1>СТРОИМ<br><span>БУДУЩЕЕ.</span></h1>
+      <p>Исследуй современную архитектуру в интерактивном 3D-мире MUSTAFO BUILD.</p>
+    </div>
+  </section>
+
+  <section class="viewer" id="viewer">
+    <div class="tag tag-left">● 3D WORLD ONLINE</div>
+    <div class="tag tag-right">MUSTAFO BUILD 3D</div>
+
+    <div id="loading">Загрузка 3D мира...</div>
+
+    <div class="hint" id="hint">
+      Мышь — вращение · Колёсико — приближение
+    </div>
+
+    <div id="walkHelp" hidden>
+      WASD — движение · Мышь — обзор · ESC — освободить мышь
+    </div>
+
+    <div class="controls">
+      <button id="resetCamera">↶</button>
+      <button id="zoomIn">+</button>
+      <button id="zoomOut">−</button>
+      <button id="dayMode">☀ День</button>
+      <button id="nightMode">☾ Ночь</button>
+      <button id="enterHouse" class="primary">Войти в виллу</button>
+      <button id="enterSkyscraper" class="primary">Войти в небоскрёб</button>
+      <button id="exitBuilding" hidden>Выйти наружу</button>
+    </div>
+
+    <div class="mobile-pad" id="mobilePad" hidden>
+      <button data-move="w">↑</button>
+      <div>
+        <button data-move="a">←</button>
+        <button data-move="s">↓</button>
+        <button data-move="d">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <article><small>ПРОЕКТ</small><strong>Modern Villa</strong></article>
+    <article><small>АРХИТЕКТУРА</small><strong>Modern Luxury</strong></article>
+    <article><small>ЗДАНИЯ</small><strong>2 объекта</strong></article>
+    <article><small>ТЕХНОЛОГИЯ</small><strong>Three.js 3D</strong></article>
+  </section>
+
+  <section class="about">
+    <div class="about-image">
+      <div class="avatar">M</div>
+      <span>MUSTAFO_CYBER</span>
+    </div>
+
+    <div class="about-content">
+      <div class="eyebrow">ABOUT THE CREATOR</div>
+      <h2>Привет! Я <span>Mustafo.</span></h2>
+      <p>
+        Я увлекаюсь программированием, созданием сайтов,
+        приложений и интерактивных 3D-проектов.
+        Моя мечта — создавать современные технологии
+        и становиться профессиональным программистом.
+      </p>
+
+      <div class="about-details">
+        <div><small>МОЁ ХОББИ</small><strong>Программирование</strong></div>
+        <div><small>МОЯ ЦЕЛЬ</small><strong>Стать профессиональным программистом</strong></div>
+        <div><small>НИКНЕЙМ</small><strong>Mustafo_Cyber</strong></div>
+        <div><small>МОЙ ПРОЕКТ</small><strong>MUSTAFO BUILD 3D</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>MUSTAFO BUILD 3D</span>
+    <span>CREATED BY MUSTAFO © 2026</span>
+  </footer>
+</main>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
